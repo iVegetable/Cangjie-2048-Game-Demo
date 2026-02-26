@@ -1,0 +1,56 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "C:\\Users\\niuqi\\.ohos\\config\\default_MyApplication2_GiLXY3nEjct4bConRw1JzDAKO_eV7GQcVeEd8NEkF3U=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001A272AABC084186A21DC99B0211F3E421526EC399015BB07DAD2ADE59E062C6D3AD5BBFC2DC744",
+          "profile": "C:\\Users\\niuqi\\.ohos\\config\\default_MyApplication2_GiLXY3nEjct4bConRw1JzDAKO_eV7GQcVeEd8NEkF3U=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:\\Users\\niuqi\\.ohos\\config\\default_MyApplication2_GiLXY3nEjct4bConRw1JzDAKO_eV7GQcVeEd8NEkF3U=.p12",
+          "storePassword": "0000001A1FDB8C6DB2866D8BCC33A8A045E45AF061A5B04F730908390D2593C7B4789EBA168FB527E8D8"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "targetSdkVersion": "6.0.2(22)",
+        "compatibleSdkVersion": "6.0.2(22)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}
